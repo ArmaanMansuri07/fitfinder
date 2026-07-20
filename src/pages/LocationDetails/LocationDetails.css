@@ -1,0 +1,72 @@
+.location-page{
+
+    background:#0A0A0A;
+
+    min-height:100vh;
+
+    padding:80px 8%;
+
+}
+
+.location-page h1{
+
+    color:white;
+
+    text-transform:capitalize;
+    padding: 20px;
+    margin-bottom:40px;
+    text-align: center;
+    font-size: 40px;
+
+}
+
+.gym-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+@media(max-width:768px){
+
+.featured-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.gym-card img{
+
+    height:220px;
+
+}
+
+}
+@media(max-width:768px){
+
+.location-page{
+
+    padding:100px 20px 60px;
+
+}
+
+.location-title{
+
+    font-size:32px;
+    text-align:center;
+    margin-bottom:30px;
+
+}
+
+.gym-grid{
+
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+
+}
+
+}

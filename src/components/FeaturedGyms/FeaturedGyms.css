@@ -1,0 +1,68 @@
+.featured-section{
+
+    padding:100px 8%;
+
+    background:#0A0A0A;
+
+}
+
+.featured-heading{
+
+    margin-bottom:40px;
+
+}
+
+.featured-heading p{
+
+    color:#B6F20E;
+
+    letter-spacing:2px;
+
+    font-weight:700;
+
+}
+
+.featured-heading h2{
+
+    color:white;
+
+    font-size:42px;
+
+    margin-top:10px;
+
+}
+
+.gym-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+@media (max-width:768px){
+
+.featured-section{
+    padding:70px 20px;
+}
+
+.featured-heading{
+    text-align:center;
+}
+
+.featured-heading h2{
+    font-size:32px;
+}
+
+.gym-grid{
+
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+
+}
+
+}
